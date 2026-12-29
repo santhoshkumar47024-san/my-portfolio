@@ -233,6 +233,7 @@ header {
     color: #aab4c8;
     font-size: 17px;
     line-height: 2;
+    text-align: center;
 }
 
 @media (max-width: 600px) {
@@ -287,6 +288,7 @@ header {
 .skill-card p {
     color: #aab4c8;
     font-size: 15px;
+    text-align: center;
 }
 
 .skill-card:hover {
@@ -345,6 +347,7 @@ header {
     color: #aab4c8;
     line-height: 1.8;
     font-size: 15px;
+    text-align:center;
 }
 
 .project-tags {
@@ -416,6 +419,7 @@ header {
 .certificate-card p {
     color: #aab4c8;
     margin-bottom: 25px;
+    text-align: center;
 }
 
 .certificate-card a {
@@ -505,6 +509,7 @@ header {
     color: #aab4c8;
     font-size: 14px;
     line-height: 1.8;
+    text-align: center;
 }
 
 /* Resume Button */
